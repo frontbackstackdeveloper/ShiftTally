@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.csv
+*.local.json
+*.log
+.env*
+TestResults/

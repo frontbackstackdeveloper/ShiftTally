@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ShiftTally/ShiftTally.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+</Solution>
